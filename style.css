@@ -1,1 +1,354 @@
 
+/* ===== ОСНОВА ===== */
+
+:root {
+  --blue: #b9e3f5;
+  --blue-dark: #4b91b9;
+  --yellow: #ffe69a;
+  --pink: #f7cddd;
+  --lavender: #ded8f5;
+  --ink: #30343b;
+  --muted: #858991;
+  --white: #ffffff;
+  --background: #f8f9fc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--background);
+  color: var(--ink);
+  padding-bottom: 100px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+/* ===== ШАПКА ===== */
+
+.header {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 22px 22px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+
+.logo span {
+  color: #e8a9c5;
+}
+
+.profile-button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--pink);
+  color: #9c5676;
+  font-size: 25px;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕЙНЕР ===== */
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 12px 22px;
+}
+
+/* ===== ПРИВЕТСТВИЕ ===== */
+
+.welcome {
+  padding: 28px 4px 30px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: var(--blue-dark);
+  margin-bottom: 12px;
+}
+
+.welcome h1 {
+  font-size: clamp(36px, 9vw, 52px);
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.welcome-description {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ===== СВОДКА ДНЯ ===== */
+
+.daily-card {
+  background: var(--blue);
+  border-radius: 25px;
+  padding: 23px;
+  color: #315d78;
+  position: relative;
+  overflow: hidden;
+}
+
+.daily-card::after {
+  content: "✳";
+  position: absolute;
+  right: -5px;
+  top: 35px;
+  font-size: 120px;
+  opacity: 0.13;
+  transform: rotate(15deg);
+}
+
+.daily-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+}
+
+.daily-card h2 {
+  font-size: 23px;
+  line-height: 1.3;
+  font-weight: 900;
+  margin-top: 27px;
+  max-width: 280px;
+  position: relative;
+  z-index: 1;
+}
+
+.daily-card p {
+  margin-top: 10px;
+  font-size: 13px;
+  position: relative;
+  z-index: 1;
+}
+
+.daily-bottom {
+  margin-top: 27px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(49, 93, 120, 0.2);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* ===== РАЗДЕЛЫ ===== */
+
+.section {
+  margin-top: 38px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.7px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 5px;
+}
+
+.sparkle,
+.memory-icon {
+  font-size: 27px;
+  color: #e5b64e;
+}
+
+/* ===== КАРТОЧКИ ===== */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.menu-card {
+  min-height: 155px;
+  border-radius: 22px;
+  padding: 17px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.menu-card:active {
+  transform: scale(0.97);
+}
+
+.blue {
+  background: var(--blue);
+}
+
+.yellow {
+  background: var(--yellow);
+}
+
+.pink {
+  background: var(--pink);
+}
+
+.lavender {
+  background: var(--lavender);
+}
+
+.card-icon {
+  font-size: 26px;
+  margin-bottom: 17px;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.card-description {
+  font-size: 11px;
+  color: #62656c;
+  margin-top: 4px;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 15px;
+  top: 14px;
+  font-size: 19px;
+  opacity: 0.65;
+}
+
+/* ===== АРХИВ ===== */
+
+.memory-placeholder {
+  background: white;
+  border: 1px dashed #d7dbe3;
+  border-radius: 22px;
+  padding: 30px 15px;
+  text-align: center;
+}
+
+.memory-placeholder > span {
+  font-size: 35px;
+}
+
+.memory-placeholder h3 {
+  font-size: 16px;
+  font-weight: 900;
+  margin-top: 12px;
+}
+
+.memory-placeholder p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* ===== НИЖНЯЯ НАВИГАЦИЯ ===== */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  min-height: 76px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(15px);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 1px solid #eceef2;
+  z-index: 10;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 9px;
+  font-weight: 800;
+  color: #969aa3;
+}
+
+.nav-item span {
+  font-size: 21px;
+}
+
+.nav-item.active {
+  color: var(--blue-dark);
+}
+
+.add-button span {
+  background: var(--yellow);
+  color: #66552b;
+  width: 43px;
+  height: 43px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 27px;
+  margin-top: -19px;
+}
+
+/* ===== БОЛЬШИЕ ЭКРАНЫ ===== */
+
+@media (min-width: 700px) {
+  .container {
+    padding-top: 25px;
+  }
+
+  .welcome {
+    padding-top: 45px;
+    padding-bottom: 40px;
+  }
+
+  .menu-card {
+    min-height: 175px;
+    padding: 22px;
+  }
+
+  .bottom-nav {
+    max-width: 700px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 20px 20px 0 0;
+  }
+    }
+
