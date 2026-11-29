@@ -5,7 +5,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>qoranta. — private family club</title>
-
   <link rel="stylesheet" href="style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,145 +14,184 @@
 
 <body>
 
-  <header class="header">
-    <a href="#" class="logo">qoranta<span>.</span></a>
-    <button class="profile-button">♡</button>
-  </header>
+<header class="header">
+  <a href="#" class="logo">qoranta<span>.</span></a>
+  <button class="profile-button">♡</button>
+</header>
 
-  <main class="container">
+<main class="container">
 
-    <!-- ПРИВЕТСТВИЕ -->
+  <section class="welcome">
+    <p class="eyebrow">PRIVATE FAMILY CLUB</p>
+    <h1>свои люди.<br>свои правила.</h1>
+    <p class="welcome-description">
+      вход по родству.<br>
+      выход не предусмотрен.
+    </p>
+  </section>
 
-    <section class="welcome">
-      <p class="eyebrow">PRIVATE FAMILY CLUB</p>
+  <section class="daily-card">
+    <div class="daily-top">
+      <span>✦ СВОДКА ДНЯ</span>
+      <span>№ 001</span>
+    </div>
+    <h2>семейная активность:<br>подозрительно высокая.</h2>
+    <p>ситуация под наблюдением.</p>
+    <div class="daily-bottom">qoranta intelligence department</div>
+  </section>
 
-      <h1>
-        свои люди.<br>
-        свои правила.
-      </h1>
+  <!-- РАЗДЕЛЫ -->
 
-      <p class="welcome-description">
-        вход по родству.<br>
-        выход не предусмотрен.
-      </p>
-    </section>
-
-    <!-- СВОДКА ДНЯ -->
-
-    <section class="daily-card">
-      <div class="daily-top">
-        <span>✦ СВОДКА ДНЯ</span>
-        <span>№ 001</span>
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">MEMBERS AREA</p>
+        <h2>территория клуба</h2>
       </div>
+      <span class="sparkle">✳</span>
+    </div>
 
-      <h2>семейная активность:<br>подозрительно высокая.</h2>
+    <div class="menu-grid">
+      <a href="#members" class="menu-card blue">
+        <span class="card-icon">♧</span>
+        <span class="card-title">состав клуба</span>
+        <span class="card-description">кто здесь главный?</span>
+        <span class="card-arrow">↗</span>
+      </a>
 
-      <p>ситуация под наблюдением.</p>
+      <a href="#events" class="menu-card yellow">
+        <span class="card-icon">✿</span>
+        <span class="card-title">события</span>
+        <span class="card-description">что на повестке?</span>
+        <span class="card-arrow">↗</span>
+      </a>
 
-      <div class="daily-bottom">
-        qoranta intelligence department
+      <a href="#news" class="menu-card pink">
+        <span class="card-icon">▤</span>
+        <span class="card-title">сводки и новости</span>
+        <span class="card-description">что произошло?</span>
+        <span class="card-arrow">↗</span>
+      </a>
+
+      <a href="#fun" class="menu-card lavender">
+        <span class="card-icon">✧</span>
+        <span class="card-title">развлечения</span>
+        <span class="card-description">проверка на своих</span>
+        <span class="card-arrow">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- СОСТАВ КЛУБА -->
+
+  <section class="section" id="members">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">THE PEOPLE BEHIND IT</p>
+        <h2>состав клуба</h2>
       </div>
-    </section>
+      <span class="sparkle">✳</span>
+    </div>
 
-    <!-- РАЗДЕЛЫ -->
+    <p class="section-description">
+      главные подозреваемые в семейной активности.
+    </p>
 
-    <section class="section">
+    <div class="members-grid" id="membersGrid"></div>
+  </section>
 
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">MEMBERS AREA</p>
-          <h2>территория клуба</h2>
-        </div>
-        <span class="sparkle">✳</span>
+  <section class="section" id="events">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">WHAT'S GOING ON</p>
+        <h2>события</h2>
       </div>
+      <span class="sparkle">✿</span>
+    </div>
 
-      <div class="menu-grid">
+    <div class="coming-card yellow">
+      <span class="coming-icon">✦</span>
+      <h3>скоро здесь будет движ.</h3>
+      <p>семейные даты, встречи и важные поводы.</p>
+    </div>
+  </section>
 
-        <a href="#" class="menu-card blue">
-          <span class="card-icon">♧</span>
-          <span class="card-title">состав клуба</span>
-          <span class="card-description">кто здесь главный?</span>
-          <span class="card-arrow">↗</span>
-        </a>
-
-        <a href="#" class="menu-card yellow">
-          <span class="card-icon">✿</span>
-          <span class="card-title">события</span>
-          <span class="card-description">что на повестке?</span>
-          <span class="card-arrow">↗</span>
-        </a>
-
-        <a href="#" class="menu-card pink">
-          <span class="card-icon">▤</span>
-          <span class="card-title">сводки и новости</span>
-          <span class="card-description">что произошло?</span>
-          <span class="card-arrow">↗</span>
-        </a>
-
-        <a href="#" class="menu-card lavender">
-          <span class="card-icon">✧</span>
-          <span class="card-title">развлечения</span>
-          <span class="card-description">проверка на своих</span>
-          <span class="card-arrow">↗</span>
-        </a>
-
+  <section class="section" id="news">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">LATEST REPORTS</p>
+        <h2>сводки и новости</h2>
       </div>
-    </section>
+      <span class="sparkle">▤</span>
+    </div>
 
-    <!-- АРХИВ -->
+    <div class="coming-card pink">
+      <span class="coming-icon">⌁</span>
+      <h3>информации пока нет.</h3>
+      <p>но редакция уже следит за ситуацией.</p>
+    </div>
+  </section>
 
-    <section class="section">
-
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">CLASSIFIED MEMORIES</p>
-          <h2>секретные материалы</h2>
-        </div>
-        <span class="memory-icon">♡</span>
+  <section class="section" id="fun">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">JUST FOR FUN</p>
+        <h2>развлечения</h2>
       </div>
+      <span class="sparkle">✧</span>
+    </div>
 
-      <div class="memory-placeholder">
-        <span>📁</span>
-        <h3>архив пока засекречен.</h3>
-        <p>но у нас есть что туда добавить.</p>
+    <div class="coming-card lavender">
+      <span class="coming-icon">♧</span>
+      <h3>проверка на своих.</h3>
+      <p>викторины, голосования и семейные игры.</p>
+    </div>
+  </section>
+
+  <!-- АРХИВ -->
+
+  <section class="section" id="archive">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">CLASSIFIED MEMORIES</p>
+        <h2>секретные материалы</h2>
       </div>
+      <span class="memory-icon">♡</span>
+    </div>
 
-    </section>
+    <div class="memory-placeholder">
+      <span>📁</span>
+      <h3>архив пока засекречен.</h3>
+      <p>но у нас есть что туда добавить.</p>
+    </div>
+  </section>
 
-  </main>
+</main>
 
-  <!-- НИЖНЯЯ НАВИГАЦИЯ -->
+<!-- ОКНО ДОСЬЕ -->
 
-  <nav class="bottom-nav">
+<div class="modal-overlay hidden" id="dossierModal">
+  <div class="modal dossier">
+    <button class="close-modal" id="closeDossier">×</button>
+    <div class="dossier-avatar" id="dossierAvatar"></div>
+    <p class="eyebrow" id="dossierNumber"></p>
+    <h2 id="dossierName"></h2>
+    <div class="dossier-role" id="dossierRole"></div>
+    <p class="dossier-description" id="dossierDescription"></p>
+    <div class="dossier-status" id="dossierStatus"></div>
+  </div>
+</div>
 
-    <a href="#" class="nav-item active">
-      <span>⌂</span>
-      главная
-    </a>
+<nav class="bottom-nav">
+  <a href="#" class="nav-item active"><span>⌂</span>главная</a>
+  <a href="#members" class="nav-item"><span>♧</span>участники</a>
+  <a href="#members" class="nav-item add-button"><span>＋</span></a>
+  <a href="#archive" class="nav-item"><span>▤</span>архив</a>
+  <a href="#fun" class="nav-item"><span>☰</span>меню</a>
+</nav>
 
-    <a href="#" class="nav-item">
-      <span>♧</span>
-      участники
-    </a>
-
-    <a href="#" class="nav-item add-button">
-      <span>＋</span>
-    </a>
-
-    <a href="#" class="nav-item">
-      <span>▤</span>
-      архив
-    </a>
-
-    <a href="#" class="nav-item">
-      <span>☰</span>
-      меню
-    </a>
-
-  </nav>
-
-  <script src="script.js"></script>
+<script src="script.js"></script>
 
 </body>
   </html>
-
+  
